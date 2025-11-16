@@ -8,7 +8,7 @@ const app = express();
 // ✅ Enable CORS for both local dev and deployed frontend
 const allowedOrigins = [
   'http://localhost:3000',             // local dev
-  'https://go-hunger.vercel.app' // your deployed frontend
+  'https://go-hunger-frontend.vercel.app' //  deployed frontend
 ];
 
 app.use(
