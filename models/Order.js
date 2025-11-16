@@ -6,13 +6,13 @@ const OrderSchema = new mongoose.Schema(
     orders: [
       {
         name: String,
-        qty: Number,
+        quantity: Number,   
         price: Number,
         size: String,
       },
     ],
     totalAmount: Number,
-    date: { type: Date, default: Date.now },
+    orderDate: { type: Date, default: Date.now },
   },
   { collection: "orders" }
 );
